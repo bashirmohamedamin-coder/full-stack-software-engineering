@@ -1,0 +1,25 @@
+
+interface CohortMember {
+  name: string;
+  location: string;
+  goals: string[];
+  githubUrl?: string;
+}
+
+const member: CohortMember = {
+  name: "Mohamed Amin Bashir",
+  location: "Garissa, Kenya",
+  goals: [
+    "Learn TypeScript and JavaScript",
+    "Become a skilled full-stack software engineer",
+    "Build real-world software projects",
+    "Improve my problem-solving skills"
+  ],
+  githubUrl: "https://github.com/bashirmohamedamin-coder"
+};
+
+function introduce(member: CohortMember): string {
+  return `Hello, my name is ${member.name}, I am from ${member.location}, and my goals are to ${member.goals.join(", ")}.`;
+}
+
+console.log(introduce(member));
